@@ -3,8 +3,7 @@ import { useState } from 'react'
 const CONTACT_ITEMS = [
   { icon: '✉', label: 'Email', value: 'srivatsan116@gmail.com' },
   { icon: 'in', label: 'LinkedIn', value: 'linkedin.com/in/srivatsan-v' },
-  { icon: '⌥', label: 'GitHub', value: 'github.com/srivatsanv30' },
-  { icon: '𝕏', label: 'Twitter / X', value: '@srivatsan_dev' },
+  { icon: '⌥', label: 'GitHub', value: 'github.com/srivatsanv30' }
 ]
 
 export default function Contact() {

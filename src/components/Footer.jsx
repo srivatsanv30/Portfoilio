@@ -18,7 +18,7 @@ export default function Footer() {
         <a href="#experience" onClick={scrollTo('experience')}>Experience</a>
         <a href="#contact" onClick={scrollTo('contact')}>Contact</a>
       </div>
-      <div className="footer-copy">© 2026 Srivatsan V. Crafted with precision & passion.</div>
+      <div className="footer-copy"> Srivatsan V. Crafted with precision & passion.</div>
     </footer>
   )
 }
